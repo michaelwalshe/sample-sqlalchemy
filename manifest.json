@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "locale": "English_United Kingdom.1252",
+  "metadata": {
+    "appmode": "python-streamlit",
+    "entrypoint": "app"
+  },
+  "python": {
+    "version": "3.12.4",
+    "package_manager": {
+      "name": "pip",
+      "version": "25.2",
+      "package_file": "requirements.txt"
+    }
+  },
+  "environment": {
+    "python": {
+      "requires": "~=3.12.0"
+    }
+  },
+  "files": {
+    "requirements.txt": {
+      "checksum": "380a2720c7749db7bb772a931f2f8224"
+    },
+    ".gitignore": {
+      "checksum": "d163aca39518b1f237228c69b4336273"
+    },
+    ".posit/publish/deployments/deployment-LC24.toml": {
+      "checksum": "4d4c64644d5f2743b6ee3f5831cc9a44"
+    },
+    ".posit/publish/sample-sqlalchemy-GUH3.toml": {
+      "checksum": "657a13dd5f3416f986c217cdd28511b0"
+    },
+    ".python-version": {
+      "checksum": "0885a8b0e7355de614d6685033e058f6"
+    },
+    "README.md": {
+      "checksum": "a66bc9458d816e37f993492dd7e47c4e"
+    },
+    "app.py": {
+      "checksum": "f3cf6f50e5f1709fa1e594bc772b7f44"
+    },
+    "data/uber.csv": {
+      "checksum": "c973e387ad08a498b839610d1cd7ebeb"
+    },
+    "main.py": {
+      "checksum": "db4d379a90f21777709ed827ca55a7eb"
+    },
+    "pyproject.toml": {
+      "checksum": "5b9cd4557c75aebfd91301d61c8e68f4"
+    },
+    "uv.lock": {
+      "checksum": "0691ab2d78d65ffb603ffcc05cbd832d"
+    }
+  }
+}
